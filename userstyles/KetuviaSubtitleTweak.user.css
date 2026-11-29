@@ -1,0 +1,14 @@
+/* ==UserStyle==
+@name         Ketuvia subtitle tweak
+@namespace    KetuviaSubtitleTweak
+@version      1.0.4
+==/UserStyle== */
+
+@-moz-document url-prefix("https://www.youtube.com/watch") {
+#rechunk-overlay {
+  font-size: 3.5em !important;
+}
+#rechunk-measurer {
+  font-size: 3.5em !important;
+}
+}
