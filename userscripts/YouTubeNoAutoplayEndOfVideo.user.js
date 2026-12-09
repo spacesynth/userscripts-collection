@@ -2,7 +2,7 @@
 // @name         # YouTube No Autoplay (End of Video)
 // @namespace    spsYouTubeNoAutoplayEndOfVideo
 // @description  Check if the autoplay crap sneaked back in
-// @version      1.0.3
+// @version      1.0.4
 // @author       spacesynth
 // @supportURL   https://github.com/spacesynth/userscripts-collection
 // @icon         https://raw.githubusercontent.com/spacesynth/userscripts-collection/master/utility/icon.png
@@ -33,7 +33,7 @@ function delay_observer() {
     if (/https:\/\/www\.youtube\.com\/watch.*/.test(window.location.href) === true) {
         var video = document.querySelector('video');
         var video_progress = ((video.currentTime / video.duration) * 100).toFixed(2);
-        if (video_progress > 80.00 && video_progress < 99.99) {
+        if (video_progress > 20.00 && video_progress < 80.00) {
             waitForKeyElements('button[aria-label="Autoplay is on"]', force_reject_all2);
         } if (video_progress > 99.99) {
             setInterval(force_reject_all, 400);
